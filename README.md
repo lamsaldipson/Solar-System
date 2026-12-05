@@ -1,6 +1,7 @@
 # SOLARIS // OMEGA
 
 [solaris.lamsaldipson2099.workers.dev](https://solaris.lamsaldipson2099.workers.dev/)
+<img width="1021" height="767" alt="image" src="https://github.com/user-attachments/assets/f36e7a3f-1c09-48e2-bf31-bc9d16543dc2" />
 
 
 An interactive 3D solar system explorer and cosmic destruction sandbox that runs directly in the browser. Built inside a single HTML file using 
@@ -93,6 +94,7 @@ No ai was used in this project
 
 ## Repository
 
-solaris.lamsaldipson2099.workers.dev
+[solaris.lamsaldipson2099.workers.dev](https://solaris.lamsaldipson2099.workers.dev/)
+<img width="1021" height="767" alt="image" src="https://github.com/user-attachments/assets/f36e7a3f-1c09-48e2-bf31-bc9d16543dc2" />
 
 [View the project on GitHub](https://github.com/lamsaldipson/Solar-System)
