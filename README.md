@@ -86,7 +86,7 @@ The screenshots below show the project and its download/use process.
 ## How It Was Made
 
 This project was made using Html, CSS and Javascript. I worked on it while learning the language. 
-and yeah i forget to commit the changes 🙃. i was so busy making it work and nice i really forget to commit 😁😜
+and yeah i forget to commit the changes 🙃. i was so focused making it work and nice i really forget to commit 😁😜
 
 ## AI Disclosure
 
