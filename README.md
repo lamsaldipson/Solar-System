@@ -1,5 +1,8 @@
 # SOLARIS // OMEGA
 
+solaris.lamsaldipson2099.workers.dev
+
+
 An interactive 3D solar system explorer and cosmic destruction sandbox that runs directly in the browser. Built inside a single HTML file using 
 HTML, CSS, JavaScript, and Three.js, 
 it lets you observe orbital mechanics across the Sun, all eight planets, and eleven moons—or experiment with orbital weapons and black hole physics.
@@ -42,6 +45,8 @@ Just have the mobile or a laptop and internet...
 
 just click the link : 
 
+
+solaris.lamsaldipson2099.workers.dev
 
 
 ## How to Use
@@ -87,5 +92,7 @@ and yeah i forget to commit the changes 🙃. i was so busy making it work and n
 No ai was used in this project
 
 ## Repository
+
+solaris.lamsaldipson2099.workers.dev
 
 [View the project on GitHub](https://github.com/lamsaldipson/Solar-System)
