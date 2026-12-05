@@ -1,6 +1,6 @@
 # SOLARIS // OMEGA
 
-solaris.lamsaldipson2099.workers.dev
+[solaris.lamsaldipson2099.workers.dev](https://solaris.lamsaldipson2099.workers.dev/)
 
 
 An interactive 3D solar system explorer and cosmic destruction sandbox that runs directly in the browser. Built inside a single HTML file using 
